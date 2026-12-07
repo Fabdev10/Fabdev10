@@ -3,6 +3,8 @@ My background in backend development has given me a solid understanding of the s
 
 Microsoft Certified: Azure Fundamentals (AZ-900)
 
+Microsoft Certified: Azure Administrator Associate (AZ-104)
+
 AWS Certified Cloud Practitioner
 
 AWS Certified Solutions Architect – Associate
