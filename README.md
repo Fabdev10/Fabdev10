@@ -15,5 +15,7 @@ HashiCorp Certified: Terraform Associate (004)
 
 GitHub Actions Certification
 
+CKA Certified Kubernetes Administrator
+
 I enjoy understanding how systems work under the hood, automating repetitive tasks, and exploring ways to make infrastructure and deployment workflows more reliable, scalable, and efficient.
 My goal is to progressively grow into a Cloud / DevOps Engineering role, combining my software development background with cloud infrastructure, automation, and operational practices.
